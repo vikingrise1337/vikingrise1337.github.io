@@ -1,5 +1,278 @@
 [
   {
+    "id": "update_16_12_2026_4a77fdb888d93258",
+    "meta": {
+      "created_at": "2026-12-14T06:28:25.359000Z",
+      "start_timestamp": "2026-12-16T06:00:00.000000Z",
+      "display_time": "12/16 06:00 - 07:00 (UTC)",
+      "title_en": "Update 16.12.2026",
+      "title_de": "Update vom 16.12.2026",
+      "title_cn": "更新 16.12.2026",
+      "title_ru": "Обновление 16.12.2026",
+      "image_url": "images/updates/update_16_12_2026_4a77fdb888d93258_1_8bda280b95a1.jpg",
+      "image_urls": [
+        "images/updates/update_16_12_2026_4a77fdb888d93258_1_8bda280b95a1.jpg"
+      ],
+      "source_keys": [
+        "4a77fdb888d9325825cbba8be1b12d1224f964eed7764e0415d7c9a484b332aa",
+        "79a01260adcab698cf59914388b5f372e5dc466a574eee5991e3c15fbbb55f9b",
+        "e30cb9813d4347162475ba98408ab1c9510fd68da013c7889ee0c84f3fe8f2f0"
+      ]
+    },
+    "en": {
+      "major": [
+        "The \"Beowulf\" themed is about to open! With Hunting Dogs alongside side, the legend returns—join Beowulf on an epic odyssey! Event Time: 2026/12/17 00:00 - 2027/01/21 00:00 UTC. Opening requirements: Reach Chief Hall level 6 and Chapter 14. Summon legendary Hunting Dogs and set them to be idle to produce \"Hunting Dog Coins\", which can be redeemed for exclusive rewards in the event shop. Collect more Hunting Dogs to increase idle yield. Awesome skins and major rewards such as themed skins for \"Inspirer·Gregory\" and \"Cursed Blade·Vali\" are coming soon. During the event, if you migrate between servers in the same season, event data will not be cleared. When migrating across seasons, event data will be reset.",
+        "The Holiday Celebration event is coming soon! Bells ring softly, good fortune comes in pairs, and the Holiday Treasure brings you on a festive adventure! You can also win the city skin \"Starwish Wonderland\". Main event duration: 2026/12/22 00:00 - 2026/12/29 00:00 UTC. Opening requirements: Reach Chief Hall level 6 and Chapter 14.",
+        "The New Year's Day event \"Welcome the New Year\" will soon begin. Where fire rises, the first light of the New Year begins. Main event duration: 2027/01/02 00:00 - 2027/1/11 23:59 UTC. Opening requirements: Reach Chief Hall level 6 and Chapter 14.",
+        "The \"Hunting Owl's Glory\" event will soon begin! Complete the Card Album to get the Mount \"Storm Owl\", and unlock tons of rewards! Event duration: 2027/01/01 00:00 - 2027/04/04 00:00 UTC. Opening requirements: Reach Chief Hall level 6 and Chapter 14.",
+        "The \"New Kingdom Celebration\" series of events will open after the Chronicles end, helping Chiefs recover from the battles and prepare for the upcoming Kingdom showdown. \"Bricks and Mortar\": Work together with Chiefs from the same Kingdom to build a giant statue commemorating the birth of the new Kingdom. \"Hunting Contest\": Pursue prey alone or surround prey with allies to compete for rank and rewards. \"Celebration Feast\": Turn ingredients obtained from hunting into delicacies to get buffs. \"Celebration Shop\": Use vouchers obtained from other celebration events to redeem items. Available Kingdoms: Kingdom servers 783 and later."
+      ],
+      "new_features": [
+        "Added SP Heroes \"Inspirer·Gregory\", \"Viking Eye·Artur\", and \"Deer Head·Laird\". They can be dispatched to battle in Kingdoms that have completed 10 battles in \"Kingdom Mayhem\".",
+        "Added the \"Assist Event\", where you can assist allies in bargaining to get better pack prices. The event unlock requirements are as follows: Players who have completed \"Kingdom Mayhem\" 1-2 times: Reach Chief Hall level 9 and Chapter 19; Players who have completed \"Kingdom Mayhem\" 3 times: Reach Chief Hall level 16 and Chapter 19; Players who have completed \"Kingdom Mayhem\" 4 or more times: Reach Chief Hall level 25 and Chapter 19.",
+        "Added the \"Troop Entrustment\" function. Tribe Jarls with the required permissions can use entrusted Troops to launch Commission Rallies and Commission Garrisons. Each player can entrust up to 1 troop, and each tribe can entrust up to 10 troops. Entrustment use and authorization are separated between Kingdom servers and KVK servers; Jarls must be on the same map as the entrusted troop to use that troop. Only players who have purchased Blessed Offerings can use this function. The Troop Entrustment function cannot be used in Battle of the Ruins/Pillage Weston/Apex Championship/Blood Oath War events."
+      ],
+      "optimizations": [
+        {
+          "title": "Increased the maximum number of tribe R4 members to 10.",
+          "items": []
+        },
+        {
+          "title": "Optimized War Merit Rewards after Kingdom Mayhem ends:",
+          "items": [
+            "Hero Shards and Skill Shards in \"Kingdom Mayhem - Svartalfheim\" have been adjusted from S1 to S2.",
+            "Hero Shards and Skill Shards in \"Kingdom Mayhem - Expedition to England\" have been adjusted from S2 to S3.",
+            "Hero Shards and Skill Shards in \"Kingdom Mayhem - Asgard's Trial\" have been adjusted from S3 to SX.",
+            "The quantities of the above shards remain unchanged."
+          ]
+        },
+        {
+          "title": "Optimized the tribe tactical command experience: R4 and R5 can place special movement markers on common monsters or troops.",
+          "items": []
+        },
+        {
+          "title": "Optimized the operation for the King to issue rewards. A list of Chiefs who previously received rewards can be added with one tap in \"Previously Distributed\".",
+          "items": []
+        },
+        {
+          "title": "Optimized tribe Red Packets: When a Surprise Bounty is obtained in \"Beast Wars\", \"Galaxy Treasure Mine\", or \"Wishing Orb\", or when a Tribe member unlocks any T8, T9, or T10 troop type, Red Packets will be issued in the tribe channel.",
+          "items": []
+        },
+        {
+          "title": "Optimized map performance for \"Kingdom Mayhem - Svartalfheim\" and \"Kingdom Mayhem - Expedition to England\".",
+          "items": []
+        },
+        {
+          "title": "Optimized Conquest Quests, added \"Quick Kills\".",
+          "items": []
+        },
+        {
+          "title": "Optimized Hero Level Talents, supporting recommend all allocation and point assignment.",
+          "items": []
+        },
+        {
+          "title": "Optimized stuttering issues during battle.",
+          "items": []
+        }
+      ],
+      "fixes": [
+        "Fixed an issue where the same hero skill was copied in different arena lineups.",
+        "Fixed an occasional issue where, after completing an arena battle, tapping another player's Avatar in chat would redirect to the arena.",
+        "Fixed an issue where item selection was not cleared after season card draw rewards were changed.",
+        "Fixed some text issues."
+      ]
+    },
+    "de": {
+      "major": [
+        "Das Themenevent \"Beowulf\" steht kurz vor dem Start! Mit Hunting Dogs an deiner Seite kehrt die Legende zurück – schließe dich Beowulf auf einer epischen Odyssee an! Event-Zeitraum: 17.12.2026 00:00 - 21.01.2027 00:00 UTC. Teilnahmebedingungen: Erreiche Chief Hall Stufe 6 und Kapitel 14. Beschwöre legendäre Hunting Dogs und setze sie untätig ein, um \"Hunting Dog Coins\" zu produzieren, die im Event-Shop gegen exklusive Belohnungen eingetauscht werden können. Sammle mehr Hunting Dogs, um den Untätigkeitsertrag zu steigern. Großartige Skins und Hauptbelohnungen wie thematische Skins für \"Inspirer·Gregory\" und \"Cursed Blade·Vali\" kommen in Kürze. Wenn du während des Events zwischen Servern derselben Saison wechselst, werden die Event-Daten nicht gelöscht. Bei einer Migration über Saisons hinweg werden die Event-Daten zurückgesetzt.",
+        "Das Holiday Celebration-Event beginnt in Kürze! Sanft läuten die Glocken, das Glück kommt im Doppelpack und der Holiday Treasure entführt dich in ein festliches Abenteuer! Du kannst auch den Stadt-Skin \"Starwish Wonderland\" gewinnen. Dauer des Hauptevents: 22.12.2026 00:00 - 29.12.2026 00:00 UTC. Teilnahmebedingungen: Erreiche Chief Hall Stufe 6 und Kapitel 14.",
+        "Das Neujahrsevent \"Welcome the New Year\" beginnt bald. Wo Feuer lodert, erwacht das erste Licht des neuen Jahres. Dauer des Hauptevents: 02.01.2027 00:00 - 11.01.2027 23:59 UTC. Teilnahmebedingungen: Erreiche Chief Hall Stufe 6 und Kapitel 14.",
+        "Das Event \"Hunting Owl's Glory\" beginnt in Kürze! Vervollständige das Card Album, um das Mount \"Storm Owl\" zu erhalten und tonnenweise Belohnungen freizuschalten! Event-Dauer: 01.01.2027 00:00 - 04.04.2027 00:00 UTC. Teilnahmebedingungen: Erreiche Chief Hall Stufe 6 und Kapitel 14.",
+        "Die Event-Reihe \"New Kingdom Celebration\" beginnt nach dem Ende der Chronicles und hilft Chiefs dabei, sich von den Schlachten zu erholen und sich auf den bevorstehenden Kingdom-Showdown vorzubereiten. \"Bricks and Mortar\": Arbeite mit Chiefs aus demselben Kingdom zusammen, um eine riesige Statue zum Gedenken an die Entstehung des neuen Kingdoms zu errichten. \"Hunting Contest\": Verfolge Beute allein oder kreise sie mit Verbündeten ein, um um Ranglistenplätze und Belohnungen zu kämpfen. \"Celebration Feast\": Verwandle bei der Jagd gesammelte Zutaten in Delikatessen, um Buffs zu erhalten. \"Celebration Shop\": Verwende Gutscheine aus anderen Celebration-Events, um Gegenstände einzulösen. Verfügbare Kingdoms: Kingdom-Server 783 und neuer."
+      ],
+      "new_features": [
+        "SP Heroes \"Inspirer·Gregory\", \"Viking Eye·Artur\" und \"Deer Head·Laird\" wurden hinzugefügt. Sie können in Kingdoms in den Kampf geschickt werden, die 10 Schlachten in \"Kingdom Mayhem\" abgeschlossen haben.",
+        "Das \"Assist Event\" wurde hinzugefügt, bei dem du Verbündeten beim Verhandeln helfen kannst, um bessere Paketpreise zu erzielen. Die Voraussetzungen zur Freischaltung des Events lauten: Spieler, die \"Kingdom Mayhem\" 1-2 Mal abgeschlossen haben: Erreiche Chief Hall Stufe 9 und Kapitel 19; Spieler, die \"Kingdom Mayhem\" 3 Mal abgeschlossen haben: Erreiche Chief Hall Stufe 16 und Kapitel 19; Spieler, die \"Kingdom Mayhem\" 4 Mal oder öfter abgeschlossen haben: Erreiche Chief Hall Stufe 25 und Kapitel 19.",
+        "Die Funktion \"Troop Entrustment\" wurde hinzugefügt. Tribe-Jarls mit den erforderlichen Berechtigungen können anvertraute Troops verwenden, um Commission Rallies und Commission Garrisons zu starten. Jeder Spieler kann bis zu 1 Troop anvertrauen, und jeder Tribe kann bis zu 10 Troops anvertraut bekommen. Nutzung und Autorisierung der Entrustment-Funktion sind zwischen Kingdom-Servern und KVK-Servern getrennt; Jarls müssen sich auf derselben Karte wie die anvertraute Troop befinden, um diese Troop einzusetzen. Nur Spieler, die Blessed Offerings erworben haben, können diese Funktion nutzen. Die Troop Entrustment-Funktion kann nicht in den Events Battle of the Ruins/Pillage Weston/Apex Championship/Blood Oath War verwendet werden."
+      ],
+      "optimizations": [
+        {
+          "title": "Die maximale Anzahl an Tribe-R4-Mitgliedern wurde auf 10 erhöht.",
+          "items": []
+        },
+        {
+          "title": "War Merit Rewards nach dem Ende von Kingdom Mayhem optimiert:",
+          "items": [
+            "Hero Shards und Skill Shards in \"Kingdom Mayhem - Svartalfheim\" wurden von S1 auf S2 angepasst.",
+            "Hero Shards und Skill Shards in \"Kingdom Mayhem - Expedition to England\" wurden von S2 auf S3 angepasst.",
+            "Hero Shards und Skill Shards in \"Kingdom Mayhem - Asgard's Trial\" wurden von S3 auf SX angepasst.",
+            "Die Mengen der oben genannten Shards bleiben unverändert."
+          ]
+        },
+        {
+          "title": "Taktische Tribe-Befehlserfahrung optimiert: R4 und R5 können spezielle Bewegungsmarkierungen auf gewöhnlichen Monstern oder Troops platzieren.",
+          "items": []
+        },
+        {
+          "title": "Der Vorgang für den King zur Vergabe von Belohnungen wurde optimiert. Eine Liste der Chiefs, die zuvor Belohnungen erhalten haben, kann unter \"Previously Distributed\" mit einem Fingertipp hinzugefügt werden.",
+          "items": []
+        },
+        {
+          "title": "Tribe Red Packets optimiert: Wenn ein Surprise Bounty in \"Beast Wars\", \"Galaxy Treasure Mine\" oder \"Wishing Orb\" erhalten wird oder wenn ein Tribe-Mitglied einen beliebigen Truppentyp der Stufen T8, T9 oder T10 freischaltet, werden Red Packets im Tribe-Kanal ausgegeben.",
+          "items": []
+        },
+        {
+          "title": "Kartenleistung für \"Kingdom Mayhem - Svartalfheim\" und \"Kingdom Mayhem - Expedition to England\" optimiert.",
+          "items": []
+        },
+        {
+          "title": "Conquest Quests optimiert, \"Quick Kills\" hinzugefügt.",
+          "items": []
+        },
+        {
+          "title": "Hero Level Talents optimiert; unterstützt nun empfohlene Gesamtverteilung und Punktezuweisung.",
+          "items": []
+        },
+        {
+          "title": "Ruckler während des Kampfes behoben und optimiert.",
+          "items": []
+        }
+      ],
+      "fixes": [
+        "Ein Problem wurde behoben, bei dem dieselbe Hero-Fähigkeit in verschiedenen Arena-Aufstellungen kopiert wurde.",
+        "Ein gelegentliches Problem wurde behoben, bei dem nach Abschluss eines Arena-Kampfes das Antippen des Avatars eines anderen Spielers im Chat zur Arena weiterleitete.",
+        "Ein Problem wurde behoben, bei dem die Gegenstandsauswahl nach einer Änderung der Season-Kartenziehungsbelohnungen nicht zurückgesetzt wurde.",
+        "Einige Textprobleme wurden behoben."
+      ]
+    },
+    "cn": {
+      "major": [
+        "“Beowulf”主题活动即将开启！Hunting Dogs相伴身侧，传奇归来——与Beowulf一同开启史诗奥德赛之旅！活动时间：2026/12/17 00:00 - 2027/01/21 00:00 UTC。开启条件：Chief Hall达到6级并完成Chapter 14。召唤传奇Hunting Dogs并将其设为放置状态以产出“Hunting Dog Coins”，可在活动商店中兑换专属奖励。收集更多Hunting Dogs可提高挂机收益。超炫皮肤以及“Inspirer·Gregory”和“Cursed Blade·Vali”主题皮肤等重磅奖励即将登场。活动期间，若在同一赛季内迁服，活动数据不会被清除。跨赛季迁服时，活动数据将被重置。",
+        "Holiday Celebration活动即将开启！铃声轻响，好事成双，Holiday Treasure将带您踏上节日冒险之旅！您还可以赢取城市皮肤“Starwish Wonderland”。主活动时间：2026/12/22 00:00 - 2026/12/29 00:00 UTC。开启条件：Chief Hall达到6级并完成Chapter 14。",
+        "元旦活动“Welcome the New Year”即将开启。薪火燃起之处，新年第一缕光芒绽放。主活动时间：2027/01/02 00:00 - 2027/1/11 23:59 UTC。开启条件：Chief Hall达到6级并完成Chapter 14。",
+        "“Hunting Owl's Glory”活动即将开始！集齐Card Album即可获得坐骑“Storm Owl”，并解锁丰厚奖励！活动时间：2027/01/01 00:00 - 2027/04/04 00:00 UTC。开启条件：Chief Hall达到6级并完成Chapter 14。",
+        "“New Kingdom Celebration”系列活动将在Chronicles结束后开启，帮助Chiefs从战斗中休养生息，为即将到来的Kingdom对决做好准备。“Bricks and Mortar”：与同Kingdom的Chiefs齐心协力建造一座巨型雕像，纪念新Kingdom的诞生。“Hunting Contest”：独自追捕猎物或与盟友合围猎物，争夺排名与丰厚奖励。“Celebration Feast”：将狩猎获得的食材制成美味佳肴以获取增益。“Celebration Shop”：使用从其他庆典活动中获得的兑换券兑换道具。开放范围：Kingdom服务器783及更高版本。"
+      ],
+      "new_features": [
+        "新增SP英雄“Inspirer·Gregory”、“Viking Eye·Artur”和“Deer Head·Laird”。已在“Kingdom Mayhem”中完成10场战斗的Kingdom可派遣他们参战。",
+        "新增“Assist Event”，您可以协助盟友砍价以获得更优惠的礼包价格。活动解锁条件如下：完成过1-2次“Kingdom Mayhem”的玩家：Chief Hall达到9级且完成Chapter 19；完成过3次“Kingdom Mayhem”的玩家：Chief Hall达到16级且完成Chapter 19；完成过4次及以上“Kingdom Mayhem”的玩家：Chief Hall达到25级且完成Chapter 19。",
+        "新增“Troop Entrustment”功能。拥有相应权限的部落Jarls可使用受托Troops发起Commission Rallies和Commission Garrisons。每位玩家最多可托管1支部队，每个部落最多可受托10支部队。Kingdom服务器与KVK服务器之间的托管使用和授权各自独立；Jarls必须与受托部队处于同一地图才能使用该部队。只有购买了Blessed Offerings的玩家才能使用此功能。Troop Entrustment功能无法在Battle of the Ruins/Pillage Weston/Apex Championship/Blood Oath War活动中使用。"
+      ],
+      "optimizations": [
+        {
+          "title": "部落R4成员上限提升至10人。",
+          "items": []
+        },
+        {
+          "title": "优化了Kingdom Mayhem结束后的War Merit Rewards：",
+          "items": [
+            "“Kingdom Mayhem - Svartalfheim”中的Hero Shards和Skill Shards由S1调整为S2。",
+            "“Kingdom Mayhem - Expedition to England”中的Hero Shards和Skill Shards由S2调整为S3。",
+            "“Kingdom Mayhem - Asgard's Trial”中的Hero Shards和Skill Shards由S3调整为SX。",
+            "上述碎片的数量保持不变。"
+          ]
+        },
+        {
+          "title": "优化了部落战术指挥体验：R4和R5可以在普通野怪或部队上放置特殊移动标记。",
+          "items": []
+        },
+        {
+          "title": "优化了国王分发奖励的操作。在“Previously Distributed”中可一键添加之前收到过奖励的Chiefs名单。",
+          "items": []
+        },
+        {
+          "title": "优化了部落Red Packets：当在“Beast Wars”、“Galaxy Treasure Mine”或“Wishing Orb”中获得Surprise Bounty，或部落成员解锁任意T8、T9、T10兵种时，将在部落频道发放Red Packets。",
+          "items": []
+        },
+        {
+          "title": "优化了“Kingdom Mayhem - Svartalfheim”和“Kingdom Mayhem - Expedition to England”的地图性能。",
+          "items": []
+        },
+        {
+          "title": "优化了Conquest Quests，新增“Quick Kills”。",
+          "items": []
+        },
+        {
+          "title": "优化了Hero Level Talents，支持一键推荐分配和加点。",
+          "items": []
+        },
+        {
+          "title": "优化了战斗中的卡顿问题。",
+          "items": []
+        }
+      ],
+      "fixes": [
+        "修复了在不同竞技场阵容中复制相同英雄技能的问题。",
+        "修复了完成竞技场战斗后，在聊天中点击其他玩家的Avatar会跳转到竞技场的偶现问题。",
+        "修复了赛季抽卡奖励更改后物品选中状态未清空的问题。",
+        "修复了部分文本问题。"
+      ]
+    },
+    "ru": {
+      "major": [
+        "Тематическое событие «Beowulf» скоро начнется! Вместе с Hunting Dogs легенда возвращается — присоединяйтесь к Beowulf в эпической одиссее! Время события: 2026/12/17 00:00 - 2027/01/21 00:00 UTC. Требования для открытия: достигните 6-го уровня Chief Hall и Chapter 14. Призывайте легендарных Hunting Dogs и отправляйте их в режим ожидания для производства «Hunting Dog Coins», которые можно обменять на эксклюзивные награды в магазине события. Собирайте больше Hunting Dogs, чтобы увеличить пассивный доход. Скоро появятся потрясающие облики и главные награды, такие как тематические облики для «Inspirer·Gregory» и «Cursed Blade·Vali». Во время события, если вы совершите миграцию между серверами одного сезона, данные события не будут сброшены. При межсезонной миграции данные события будут сброшены.",
+        "Событие «Holiday Celebration» скоро начнется! Колокольчики тихо звенят, удача приходит парами, а Holiday Treasure приглашает вас в праздничное приключение! Вы также можете выиграть облик города «Starwish Wonderland». Время проведения основного события: 2026/12/22 00:00 - 2026/12/29 00:00 UTC. Требования для открытия: достигните 6-го уровня Chief Hall и Chapter 14.",
+        "Новогоднее событие «Welcome the New Year» скоро начнется. Там, где возгорается огонь, зарождается первый свет Нового года. Время проведения основного события: 2027/01/02 00:00 - 2027/1/11 23:59 UTC. Требования для открытия: достигните 6-го уровня Chief Hall и Chapter 14.",
+        "Событие «Hunting Owl's Glory» скоро начнется! Заполните Card Album, чтобы получить маунта «Storm Owl», и разблокируйте множество наград! Время события: 2027/01/01 00:00 - 2027/04/04 00:00 UTC. Требования для открытия: достигните 6-го уровня Chief Hall и Chapter 14.",
+        "Серия событий «New Kingdom Celebration» откроется после окончания Chronicles, помогая Chiefs восстановиться после битв и подготовиться к предстоящему Kingdom showdown. «Bricks and Mortar»: работайте сообща с Chiefs из одного Kingdom, чтобы построить гигантскую статую в честь рождения нового Kingdom. «Hunting Contest»: преследуйте добычу в одиночку или окружайте ее вместе с союзниками, соревнуясь за ранг и награды. «Celebration Feast»: превращайте добытые на охоте ингредиенты в деликатесы, чтобы получать баффы. «Celebration Shop»: используйте ваучеры, полученные в других праздничных событиях, для обмена на предметы. Доступные Kingdoms: серверы Kingdom 783 и новее."
+      ],
+      "new_features": [
+        "Добавлены SP Heroes «Inspirer·Gregory», «Viking Eye·Artur» и «Deer Head·Laird». Их можно отправлять в бой в Kingdoms, которые завершили 10 битв в «Kingdom Mayhem».",
+        "Добавлено событие «Assist Event», где вы можете помогать союзникам торговаться, чтобы получать более выгодные цены на наборы. Требования для разблокировки события следующие: Игроки, завершившие «Kingdom Mayhem» 1-2 раза: достигните 9-го уровня Chief Hall и Chapter 19; Игроки, завершившие «Kingdom Mayhem» 3 раза: достигните 16-го уровня Chief Hall и Chapter 19; Игроки, завершившие «Kingdom Mayhem» 4 и более раз: достигните 25-го уровня Chief Hall и Chapter 19.",
+        "Добавлена функция «Troop Entrustment». Tribe Jarls с необходимыми разрешениями могут использовать доверенные Troops для запуска Commission Rallies и Commission Garrisons. Каждый игрок может доверить до 1 troop, а каждое племя может принять до 10 troops. Использование и авторизация доверия разделены между серверами Kingdom и KVK; Jarls должны находиться на той же карте, что и доверенные troop, чтобы использовать их. Использовать эту функцию могут только игроки, купившие Blessed Offerings. Функцию Troop Entrustment нельзя использовать в событиях Battle of the Ruins/Pillage Weston/Apex Championship/Blood Oath War."
+      ],
+      "optimizations": [
+        {
+          "title": "Максимальное количество участников R4 в племени увеличено до 10.",
+          "items": []
+        },
+        {
+          "title": "Оптимизированы War Merit Rewards после окончания Kingdom Mayhem:",
+          "items": [
+            "Hero Shards и Skill Shards в «Kingdom Mayhem - Svartalfheim» были скорректированы с S1 на S2.",
+            "Hero Shards и Skill Shards в «Kingdom Mayhem - Expedition to England» были скорректированы с S2 на S3.",
+            "Hero Shards и Skill Shards в «Kingdom Mayhem - Asgard's Trial» были скорректированы с S3 на SX.",
+            "Количество указанных выше shards осталось без изменений."
+          ]
+        },
+        {
+          "title": "Оптимизировано тактическое командование племени: R4 и R5 могут размещать специальные маркеры перемещения на обычных монстрах или troops.",
+          "items": []
+        },
+        {
+          "title": "Оптимизирован процесс выдачи наград King. Список Chiefs, ранее получавших награды, теперь можно добавить в одно касание в «Previously Distributed».",
+          "items": []
+        },
+        {
+          "title": "Оптимизированы племенные Red Packets: при получении Surprise Bounty в «Beast Wars», «Galaxy Treasure Mine» или «Wishing Orb», либо когда участник Tribe разблокирует любой тип войск T8, T9 или T10, Red Packets будут отправлены в чат племени.",
+          "items": []
+        },
+        {
+          "title": "Оптимизирована производительность карты для «Kingdom Mayhem - Svartalfheim» и «Kingdom Mayhem - Expedition to England».",
+          "items": []
+        },
+        {
+          "title": "Оптимизированы Conquest Quests, добавлены «Quick Kills».",
+          "items": []
+        },
+        {
+          "title": "Оптимизированы Hero Level Talents, добавлена поддержка рекомендуемого распределения и назначения очков.",
+          "items": []
+        },
+        {
+          "title": "Оптимизированы проблемы с задержками и подергиваниями во время боя.",
+          "items": []
+        }
+      ],
+      "fixes": [
+        "Исправлена ошибка, из-за которой один и тот же навык героя копировался в различных составах на арене.",
+        "Исправлена редкая ошибка, из-за которой после завершения боя на арене нажатие на Avatar другого игрока в чате перенаправляло на арену.",
+        "Исправлена ошибка, из-за которой выбор предметов не сбрасывался после изменения наград за сезонный card draw.",
+        "Исправлены некоторые текстовые ошибки."
+      ]
+    }
+  },
+  {
     "id": "update_24_11_2026_288352",
     "meta": {
       "created_at": "2026-11-24T06:58:24.244000Z",
