@@ -1,5 +1,29 @@
 [
   {
+    "id": "1586909960133152939",
+    "date": "28. Dez 2026",
+    "image": "images/news/1586909960133152939_1_b064cc6c2f86.jpg",
+    "code": "VR2027",
+    "expiry": null,
+    "link": null,
+    "en": {
+      "title": "Viking Rise Code: VR2027",
+      "content": "🎆   Code: VR2027 First come, first served! Each Chief ID can claim this code once."
+    },
+    "de": {
+      "title": "Viking Rise Code: VR2027",
+      "content": "🎆   Code: VR2027 Wer zuerst kommt, mahlt zuerst! Jede Chief ID kann diesen Code einmal einlösen."
+    },
+    "cn": {
+      "title": "Viking Rise 兑换码：VR2027",
+      "content": "🎆   兑换码：VR2027 先到先得！每个酋长ID可领取此兑换码一次。"
+    },
+    "ru": {
+      "title": "Код Viking Rise: VR2027",
+      "content": "🎆   Код: VR2027 Кто первый успел, того и награда! Каждый ID вождя может активировать этот код один раз."
+    }
+  },
+  {
     "id": "1586609548465143997",
     "date": "27. Dez 2026",
     "image": "images/news/1586609548465143997_1_54234bc40ad7.jpg",
